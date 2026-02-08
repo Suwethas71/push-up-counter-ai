@@ -35,13 +35,15 @@ pip install -r requirements.txt
 #Open terminal and run:
 python pushup_counter.py
 
-Make sure your full body (especially arms) is visible to the webcam.
+# How to Stop/Exit
+Press q
+
+#Note
+=>Make sure your full body (especially arms) is visible to the webcam.
 
 ##  Output
 Repetitions are displayed on the screen live
-
 Angle of the elbow is shown for feedback
-
 A video named pushup_counter_output.mp4 is saved in the current folder
 
 #Feedback or Any queries?
